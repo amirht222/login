@@ -1,0 +1,42 @@
+<!doctype html>
+<html dir="rtl" lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./assets/css/output.css" rel="stylesheet" />
+    <title>UCIAM Login</title>
+    <link rel="icon" href="./assets/img/favicon.png" type="image/x-icon" />
+  </head>
+
+  <body class="relative flex h-screen items-center justify-center">
+    <!-- Background -->
+    <div
+      class="absolute h-full w-full opacity-10"
+      style="
+        background-image: url(&quot;./assets/img/svg/texture-bank-mellat.svg&quot;);
+      "
+    ></div>
+
+    <!-- Card -->
+    <main
+      class="z-50 mx-19 flex h-[calc(100vh-100px)] max-h-216 w-full max-w-7xl overflow-hidden rounded-[38px] bg-white shadow-[0_0_30px_0_rgba(0,0,0,0.25)]"
+    >
+      <!-- Right Section (Dynamic) -->
+      <section
+        id="view-slot"
+        class="relative h-full flex-1 overflow-y-auto pt-14"
+        aria-live="polite"
+      ></section>
+
+      <!-- Left Section (Static) -->
+      <figure class="hidden flex-1 lg:block">
+        <img
+          src="./assets/img/register-layout-new-bg.png"
+          alt="background image beside form"
+          class="size-full object-cover"
+        />
+      </figure>
+    </main>
+    <script type="module" src="./assets/js/main.js"></script>
+  </body>
+</html>
